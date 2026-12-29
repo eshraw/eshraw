@@ -7,5 +7,5 @@ I work on APIs, scalability and access management, and build side projects.
 - **[Open Product Primer](https://github.com/eshraw/REPO)**: a CLI that adds a decision and context layer to git repos
 - **[Hematocrit](https://github.com/eshraw/Hematocrit)**: a blood test for your codebase. A terminal app that shows its split between docs, tests and code, written in Blood
 
-### Find me
-[LinkedIn]([https://linkedin.com/in/YOUR-HANDLE](https://www.linkedin.com/in/eshrawat/?locale=en-US))
+### Reach out and connect ⬇️
+[LinkedIn](https://www.linkedin.com/in/eshrawat/?locale=en-US)
